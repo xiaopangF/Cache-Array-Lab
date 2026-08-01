@@ -1,0 +1,11 @@
+.idea/
+.venv/
+.vs/
+
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+__pycache__/
+.pytest_cache/

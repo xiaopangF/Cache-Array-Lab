@@ -1,0 +1,7 @@
+@echo off
+setlocal
+
+call "C:\Program Files\Microsoft Visual Studio\18\Insiders\Common7\Tools\VsDevCmd.bat" -arch=x64 -host_arch=x64
+if errorlevel 1 exit /b %errorlevel%
+
+cl /nologo /O2 /std:c17 /W4 cache_lab.c /Fe:cache_lab.exe
